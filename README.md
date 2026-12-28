@@ -6,7 +6,7 @@ UI test automation for automationexercise.com using Playwright and TypeScript.
 - Home page loads with the correct title
 - Login with wrong password shows an error
 - New user can sign up and create an account
-
+- Product search shows the matching result
 ## Tools used
 Playwright, TypeScript, Page Object Model, GitHub Actions
 
